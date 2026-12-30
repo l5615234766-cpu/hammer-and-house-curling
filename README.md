@@ -19,3 +19,6 @@ no dependencies, no network requests — open `game/index.html` and play.
 - `game/index.html` — the whole game (HTML/CSS/JS in one file, works offline)
 - `main.ts` — entry-point note for tooling that expects one
 - `screenshots/` — gameplay screenshots (to be captured before submission)
+
+
+[![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125) [![make.fun repo](https://make.fun/badge/repo/l5615234766-cpu/hammer-and-house-curling.svg)](https://make.fun/bounty/best-curling-game-20261228-2125) [![make.fun](https://make.fun/badge/github/l5615234766-cpu.svg)](https://make.fun/@golden-tapir-94-8417)
