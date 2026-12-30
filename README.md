@@ -22,3 +22,5 @@ no dependencies, no network requests — open `game/index.html` and play.
 
 
 [![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125) [![make.fun repo](https://make.fun/badge/repo/l5615234766-cpu/hammer-and-house-curling.svg)](https://make.fun/bounty/best-curling-game-20261228-2125) [![make.fun](https://make.fun/badge/github/l5615234766-cpu.svg)](https://make.fun/@golden-tapir-94-8417)
+
+[![make.fun rank](https://make.fun/badge/best-curling-game-20261228-2125/l5615234766-cpu/hammer-and-house-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125) [![make.fun reward](https://make.fun/badge/best-curling-game-20261228-2125/l5615234766-cpu/hammer-and-house-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
